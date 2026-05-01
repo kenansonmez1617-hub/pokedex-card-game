@@ -1,9 +1,9 @@
-<h1 align="center">🎬 Netflix Clone React App</h1>
+<h1 align="center">🎴 Pokedex Card Game – React Pokémon Card Battle App</h1>
 
 <p align="center">
-React kullanılarak geliştirilmiş, film ve dizi içeriklerini listeleyebilen,
-film detaylarını görüntüleyebilen ve izleme listesi oluşturulabilen
-modern ve responsive bir <strong>Netflix Clone Application</strong> projesidir.
+React kullanılarak geliştirilmiş, Pokémon kartlarını listeleyen ve
+iki takım arasında rastgele oluşturan takımlar ile eğlenceli ve responsive bir
+<strong>Pokémon Card Game</strong> projesidir.
 </p>
 
 <hr>
@@ -11,17 +11,19 @@ modern ve responsive bir <strong>Netflix Clone Application</strong> projesidir.
 <h2>📌 Proje Amacı</h2>
 
 <p>
-Bu proje; React ekosistemi, component mimarisi, state management ve API entegrasyonu
-konularında pratik yapmak amacıyla geliştirilmiştir.
-Gerçek dünya uygulama yapısına yakın bir frontend mimarisi hedeflenmiştir.
+Bu proje; React component yapısını, props kullanımını, state mantığını
+ve dinamik liste render işlemlerini öğrenmek amacıyla geliştirilmiştir.
+Uygulama içerisinde Pokémon kartları rastgele iki farklı takıma ayrılır
+ve toplam experience puanlarına göre kazanan takım belirlenir.
 </p>
 
 <ul>
-<li>Film ve dizi listeleme</li>
-<li>Film detay sayfası</li>
-<li>İzleme listesi oluşturma</li>
-<li>Dinamik veri yönetimi</li>
-<li>Responsive kullanıcı arayüzü</li>
+<li>Dinamik Pokémon kartları oluşturma</li>
+<li>Props ile veri aktarımı</li>
+<li>Component mimarisi</li>
+<li>Liste render işlemleri</li>
+<li>Random takım oluşturma algoritması</li>
+<li>Experience puanı hesaplama</li>
 </ul>
 
 <hr>
@@ -29,13 +31,12 @@ Gerçek dünya uygulama yapısına yakın bir frontend mimarisi hedeflenmiştir.
 <h2>🛠 Kullanılan Teknolojiler</h2>
 
 <ul>
-<li>React (Functional Components & Hooks)</li>
-<li>React Router DOM</li>
-<li>Redux</li>
-<li>Axios</li>
+<li>React</li>
+<li>JavaScript (ES6)</li>
 <li>CSS3</li>
-<li>TMDB API</li>
-<li>Lucide React Icons</li>
+<li>Class Components</li>
+<li>Props & DefaultProps</li>
+<li>Array Methods (map, reduce, splice)</li>
 </ul>
 
 <hr>
@@ -43,14 +44,13 @@ Gerçek dünya uygulama yapısına yakın bir frontend mimarisi hedeflenmiştir.
 <h2>✨ Öne Çıkan Özellikler</h2>
 
 <ul>
-<li>Popüler film ve dizileri listeleme</li>
-<li>Film detay sayfası</li>
-<li>Oyuncu bilgilerini görüntüleme</li>
-<li>Watch List (İzleme listesi) sistemi</li>
-<li>Redux ile state yönetimi</li>
-<li>Responsive modern UI tasarımı</li>
-<li>Loading ve error state yönetimi</li>
-<li>Temiz ve modüler component yapısı</li>
+<li>Pokémon kart sistemi</li>
+<li>Dinamik Pokémon görselleri</li>
+<li>Random takım dağıtımı</li>
+<li>Toplam experience hesaplama</li>
+<li>Kazanan takım belirleme</li>
+<li>Responsive kart tasarımı</li>
+<li>Temiz component yapısı</li>
 </ul>
 
 <hr>
@@ -58,11 +58,14 @@ Gerçek dünya uygulama yapısına yakın bir frontend mimarisi hedeflenmiştir.
 <h2>🔮 Geliştirilebilir Özellikler</h2>
 
 <ul>
-<li>Film arama sistemi</li>
+<li>Functional Component yapısına geçiş</li>
+<li>Hooks kullanımı</li>
 <li>Dark / Light mode</li>
-<li>Kategori filtreleme</li>
-<li>Favori filmler sistemi</li>
-<li>Kullanıcı authentication sistemi</li>
+<li>Pokémon arama sistemi</li>
+<li>Gerçek PokéAPI entegrasyonu</li>
+<li>Animasyon efektleri</li>
+<li>Ses efektleri</li>
+<li>Skor tablosu sistemi</li>
 </ul>
 
 <hr>
@@ -70,24 +73,17 @@ Gerçek dünya uygulama yapısına yakın bir frontend mimarisi hedeflenmiştir.
 <h2>📂 Proje Yapısı</h2>
 
 <pre>
-netflix-clone-react/
+pokedex-card-game/
 │
+├── public/
 ├── src/
-│   ├── components/
-│   │   ├── button/
-│   │   ├── error/
-│   │   ├── footer/
-│   │   ├── header/
-│   │   ├── loader/
-│   │
-│   ├── pages/
-│   │   ├── home/
-│   │   ├── movie/
-│   │   ├── watch-list/
-│   │
-│   ├── redux/
-│   ├── utils/
+│   ├── Pokecard.jsx
+│   ├── Pokedex.jsx
+│   ├── Pokegame.jsx
 │   ├── App.jsx
+│   ├── App.css
+│   ├── Pokecard.css
+│   ├── Pokedex.css
 │   ├── main.jsx
 │
 ├── image.png
@@ -118,25 +114,19 @@ netflix-clone-react/
 <p>Projeyi klonlayın:</p>
 
 <pre>
-git clone https://github.com/kenansonmez1617-hub/netflix-clone-react.git
+git clone https://github.com/kenansonmez1617-hub/pokedex-card-game.git
 </pre>
 
 <p>Proje klasörüne girin:</p>
 
 <pre>
-cd netflix-clone-react
-</pre>
-
-<p>Bağımlılıkları yükleyin:</p>
-
-<pre>
-npm install
+cd pokedex-card-game
 </pre>
 
 <p>Projeyi başlatın:</p>
 
 <pre>
-npm run dev
+npm start
 </pre>
 
 <hr>

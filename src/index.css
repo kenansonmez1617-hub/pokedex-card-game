@@ -1,24 +1,19 @@
-@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap");
 
-@layer base {
-  body {
-    @apply bg-linear-to-br from-[#141414] via-[#1a1a1a] to-[#0a0a0a] text-[#e6e6e6];
-  }
-
-  a,
-  button {
-    @apply transition duration-300 cursor-pointer;
-  }
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Inter", sans-serif;
+  background-color: #eceff1;
+  font-weight: bold;
+  text-align: center;
 }
 
-@layer utilities {
-  .padding {
-    @apply p-5 md:p-10 lg:px-15 xl:px-20;
-  }
-}
-
-@layer components {
-  .hero-btn {
-    @apply py-2 px-6 bg-linear-to-br from-red-600 to-red-700 rounded-lg transition duration-300 hover:scale-105 hover:shadow-xl hover:brightness-90 min-w-41.25 flex items-center justify-center gap-2 font-medium;
-  }
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
 }
